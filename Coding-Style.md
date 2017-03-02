@@ -29,9 +29,11 @@ Hou het simpel, kort en krachtig. Hou geen rekening met platformen die we niet m
 ```C++
 namespace foo {
 
-class Foo {
+class Foo : public ParentFoo {
 public:
-	Foo();
+	Foo(int var) : m_var(var) {
+		std::cout << "Initialized!\n";
+	}
 
 	~Foo();
 
@@ -45,7 +47,7 @@ private:
 	void someFunc() {
 		// Let op de spaties Sam ;)
 		for (int i = 5; i<10; i++) {
-			if (timesFive(i) == 35) {
+			if (timesFive(i) <= 35) {
 				std::cout << "Foo\n";
 			} else {
 				std::cout << "Bar\n";
