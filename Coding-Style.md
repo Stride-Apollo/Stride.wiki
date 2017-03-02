@@ -4,14 +4,14 @@ Hou het simpel, kort en krachtig. Hou geen rekening met platformen die we niet m
 
 # Indentatie
 
-  * Tab karakters (afwijkend) waar mogelijk.
+  * Tab karakters waar mogelijk _(afwijkend)_.
   * Access modifiers en namespaces niet indenteren. 
 
 # Spatie en newlines
 
   * `*` en `&` bij type zetten (`int*& a`).
   * Géén spatie tussen twee sluitende template bekjes `template<A, vector<int>>`.
-  * 1TBS is, zoals de naam het zegt, de One True Brace Style en daar mag dus niet van afgeweken worden, ook niet voor klassen of methodes (géén newline voor een `{`, nooit) (afwijkend)
+  * 1TBS is, zoals de naam het zegt, de One True Brace Style en daar mag dus niet van afgeweken worden, ook niet voor klassen of methodes (géén newline voor een `{`, nooit) _(afwijkend)_
 
 # Header guards
 
@@ -19,7 +19,7 @@ Hou het simpel, kort en krachtig. Hou geen rekening met platformen die we niet m
 
 # Naamgeving
 
-  * Methodes -> camelCase: `ikBenEenMethode` (afwijkend)
+  * Methodes -> camelCase: `ikBenEenMethode` _(afwijkend)_
   * Classes -> PascalCase: `IkBenEenKlasse`
   * Attributes -> snake_case + prefix: `m_ik_ben_een_attribuut` (met prefix `g_` voor static vars)
   * Variabelen -> snake_case: `ik_ben_een_variabele`
