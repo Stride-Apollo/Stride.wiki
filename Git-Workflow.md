@@ -13,7 +13,7 @@ git add / git commit / ...
 
 Om de **master** in **newBranch** te mergen (bijvoorbeeld wegens nieuwe functionaliteit in master):
 ```sh
-git fetch          # <--- als ge nog niet de nieuwe aanpassingen hebt
+git fetch                   # als ge nog niet de nieuwe aanpassingen hebt
 git merge master
 ```
 
