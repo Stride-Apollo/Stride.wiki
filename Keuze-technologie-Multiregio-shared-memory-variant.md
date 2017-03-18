@@ -19,5 +19,5 @@ Daarnaast is er nog een belangrijke factor: de Simulator zelf is ook geparalleli
   * **OpenMP**: Gebruik van OpenMP lijkt ons niet aangeraden voor het regelen van Simulators onderling. De focus van OpenMP ligt op HPC, en controle krijgen over de communicatie tussen de processen is lastiger. Dit blijkt ook uit sommige links van hierboven.
   * **TBB**
     * **TBB**: Vanzelfsprekend moet dit goed werken.
-    * **OpenMP**: Zelfde problemen als hierboven.
+    * **OpenMP**: Zelfde problemen als `std::thread` en OpenMP.
 
