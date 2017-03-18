@@ -7,7 +7,7 @@ De voorgestelde mogelijkheden zijn:
 
 Op basis van de ervaring van onze groep zijn er niet veel betere alternatieven beschikbaar. De eerste 2 zijn [vrij gelijkaardig](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2007/n2184.html#Goals). Aangezien sommigen onder ons al ervaring hebben met C++ threading, is er niet echt een reden om voor Boost.Thread te kiezen.
 
-Daarnaast is er nog een belangrijke factor: de Simulator zelf is ook geparalleliseerd. Hiervoor moet zowel OpenMP als TBB ondersteunt worden. De gekozen oplossing moet dus compatibel zijn met beiden, en liefst zonder code te moeten schrijven afhankelijk van de gekozen library (i.e. macros). We vatten de compatibiliteit samen in een de volgende lijst. (Het eerste niveau staat voor de library voor Simulators onderling (i.e. MR), het tweede niveau staat voor de library gebruikt binnenin een Simulator).
+Daarnaast is er nog een belangrijke factor: de Simulator zelf is ook geparalleliseerd. Hiervoor moet zowel OpenMP als TBB ondersteund worden. De gekozen oplossing moet dus compatibel zijn met beiden, en liefst zonder code te moeten schrijven afhankelijk van de gekozen library (i.e. macros). We vatten de compatibiliteit samen in een de volgende lijst. (Het eerste niveau staat voor de library voor Simulators onderling (i.e. MR), het tweede niveau staat voor de library gebruikt binnenin een Simulator).
 
   * **`std::thread`**
     * **TBB**: Mixen is meestal geen probleem, Intel probeert TBB up to date te houden met de nieuwste standaard. Indien mogelijk, prefereer `std::thread`.
